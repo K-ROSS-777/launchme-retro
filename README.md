@@ -9,6 +9,8 @@ where it works, bezels for 4:3 games, save states, play time and a menu on the G
 
 LaunchME is free and will never be sold.
 
+Website, with screenshots and a 30-second film: https://launchme-retro.vercel.app
+
 > LaunchME is an independent game library organizer and launcher. No commercial games, copyrighted ROMs, or
 > proprietary console BIOS files are included with this software.
 

@@ -9,6 +9,8 @@ panorámica donde funciona, marcos para los juegos 4:3, estados guardados, tiemp
 
 LaunchME es gratuito y nunca se venderá.
 
+Sitio web, con capturas y un video de 30 segundos: https://launchme-retro.vercel.app/es/
+
 > LaunchME es un organizador y lanzador independiente de bibliotecas de juegos. Este software no incluye juegos
 > comerciales, ROM con derechos de autor ni archivos BIOS propietarios de consolas.
 
